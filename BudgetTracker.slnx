@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BudgetTracker.Api/BudgetTracker.Api.csproj" />
+  <Project Path="BudgetTracker.Application/BudgetTracker.Application.csproj" />
+  <Project Path="BudgetTracker.Domain/BudgetTracker.Domain.csproj" />
+  <Project Path="BudgetTracker.Infrastructure/BudgetTracker.Infrastructure.csproj" />
+  <Project Path="BudgetTracker.Shared/BudgetTracker.Shared.csproj" />
+</Solution>
