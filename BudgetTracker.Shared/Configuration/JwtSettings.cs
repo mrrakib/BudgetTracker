@@ -1,4 +1,4 @@
-namespace BudgetTracker.Api.Configuration;
+namespace BudgetTracker.Shared.Configuration;
 
 public class JwtSettings
 {

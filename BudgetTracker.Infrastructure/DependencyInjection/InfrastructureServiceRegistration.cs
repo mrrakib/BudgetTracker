@@ -1,6 +1,7 @@
+using BudgetTracker.Application.Interfaces.Repositories;
 using BudgetTracker.Infrastructure.Data;
+using BudgetTracker.Infrastructure.Repositories;
 using BudgetTracker.Infrastructure.Repositories.Base;
-using BudgetTracker.Infrastructure.Repositories.Interfaces;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
@@ -18,6 +19,8 @@ public static class InfrastructureServiceRegistration
 
         services.AddScoped<IUnitOfWork, UnitOfWork>();
         services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
+        services.AddScoped<IUserRepository, UserRepository>();
+        services.AddScoped<IRefreshTokenRepository, RefreshTokenRepository>();
 
         return services;
     }

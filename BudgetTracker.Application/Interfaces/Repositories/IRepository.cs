@@ -1,7 +1,7 @@
 using System.Linq.Expressions;
 using BudgetTracker.Domain.Entities.Base;
 
-namespace BudgetTracker.Infrastructure.Repositories.Interfaces;
+namespace BudgetTracker.Application.Interfaces.Repositories;
 
 public interface IRepository<T> where T : BaseEntity
 {

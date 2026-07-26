@@ -1,4 +1,4 @@
-namespace BudgetTracker.Infrastructure.Repositories.Interfaces;
+namespace BudgetTracker.Application.Interfaces.Repositories;
 
 public interface IUnitOfWork : IDisposable
 {

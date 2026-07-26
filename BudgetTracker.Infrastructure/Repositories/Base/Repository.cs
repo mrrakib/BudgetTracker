@@ -1,7 +1,7 @@
 using System.Linq.Expressions;
 using BudgetTracker.Domain.Entities.Base;
 using BudgetTracker.Infrastructure.Data;
-using BudgetTracker.Infrastructure.Repositories.Interfaces;
+using BudgetTracker.Application.Interfaces.Repositories;
 using Microsoft.EntityFrameworkCore;
 
 namespace BudgetTracker.Infrastructure.Repositories.Base;

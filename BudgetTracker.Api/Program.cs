@@ -1,5 +1,5 @@
 using System.Text;
-using BudgetTracker.Api.Configuration;
+using BudgetTracker.Shared.Configuration;
 using BudgetTracker.Api.Middleware;
 using BudgetTracker.Application.DependencyInjection;
 using BudgetTracker.Infrastructure.DependencyInjection;

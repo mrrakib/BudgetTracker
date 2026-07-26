@@ -1,5 +1,5 @@
 using BudgetTracker.Infrastructure.Data;
-using BudgetTracker.Infrastructure.Repositories.Interfaces;
+using BudgetTracker.Application.Interfaces.Repositories;
 using Microsoft.EntityFrameworkCore.Storage;
 
 namespace BudgetTracker.Infrastructure.Repositories.Base;
